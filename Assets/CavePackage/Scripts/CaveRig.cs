@@ -246,6 +246,7 @@ namespace CavePackage
 
                 s.savedState = CaveCameraState.Capture(s.camera);
                 s.renderTexture = CreateSurfaceTexture(s);
+                s.camera.enabled = true; // no prefab do pacote as câmeras ficam desligadas até o rig assumir
                 s.camera.targetTexture = s.renderTexture;
                 s.camera.rect = new Rect(0f, 0f, 1f, 1f);
                 s.camera.usePhysicalProperties = false;

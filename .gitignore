@@ -79,6 +79,8 @@ mono_crash.*
 *.aab
 *.unitypackage
 *.unitypackage.meta
+# exceção: pacotes reutilizáveis gerados pelo menu CAVE ▸ Exportar pacote (vão para o Git LFS)
+!/Exports/*.unitypackage
 *.app
 
 # Crashlytics generated file

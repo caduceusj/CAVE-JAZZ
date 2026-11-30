@@ -78,6 +78,7 @@ namespace CavePackage
     internal struct CaveCameraState
     {
         public bool valid;
+        public bool enabled;
         public RenderTexture targetTexture;
         public Vector3 localPosition;
         public Quaternion localRotation;
@@ -93,6 +94,7 @@ namespace CavePackage
             return new CaveCameraState
             {
                 valid = true,
+                enabled = cam.enabled,
                 targetTexture = cam.targetTexture,
                 localPosition = t.localPosition,
                 localRotation = t.localRotation,
@@ -107,6 +109,7 @@ namespace CavePackage
         public void Restore(Camera cam)
         {
             if (!valid || cam == null) return;
+            cam.enabled = enabled;
             cam.targetTexture = targetTexture;
             cam.transform.localPosition = localPosition;
             cam.transform.localRotation = localRotation;
