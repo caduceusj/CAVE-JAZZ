@@ -292,27 +292,27 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: cc54a8b63a6099e4ca83bbd823c4bd03, type: 3}
       propertyPath: m_LocalScale.x
-      value: 170
+      value: 250
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: cc54a8b63a6099e4ca83bbd823c4bd03, type: 3}
       propertyPath: m_LocalScale.y
-      value: 170
+      value: 250
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: cc54a8b63a6099e4ca83bbd823c4bd03, type: 3}
       propertyPath: m_LocalScale.z
-      value: 170
+      value: 250
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: cc54a8b63a6099e4ca83bbd823c4bd03, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 14.189566
+      value: 13.976
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: cc54a8b63a6099e4ca83bbd823c4bd03, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 9.796509
+      value: 10.72
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: cc54a8b63a6099e4ca83bbd823c4bd03, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 3.1045685
+      value: 4.112
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: cc54a8b63a6099e4ca83bbd823c4bd03, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1785,7 +1785,7 @@ Transform:
   m_GameObject: {fileID: 167983719}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 15.74895, y: 9.756979, z: 5.239}
+  m_LocalPosition: {x: 15.562, y: 9.756979, z: 5.239}
   m_LocalScale: {x: 3.0999002, y: 5, z: 0.2}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -16500,6 +16500,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 45099d624c1e6c14e9514f4e5ea1ed9c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Klak.Spout.Runtime::Klak.Spout.SpoutSender
+  _spoutName: Spout Sender
+  _keepAlpha: 0
+  _captureMethod: 2
+  _sourceCamera: {fileID: 0}
+  _sourceTexture: {fileID: 8400000, guid: 07369e0bde35a844e9a89dc9756c36f1, type: 2}
+  _resources: {fileID: 0}
 --- !u!1 &1569612510
 GameObject:
   m_ObjectHideFlags: 0
@@ -16636,16 +16642,24 @@ PrefabInstance:
     m_TransformParent: {fileID: 1985846907}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: ecd65d1332f86154aa5a59c546e2b719, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 200
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ecd65d1332f86154aa5a59c546e2b719, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 150
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: ecd65d1332f86154aa5a59c546e2b719, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 14.09895
+      value: 14.072
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecd65d1332f86154aa5a59c546e2b719, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 8.50698
+      value: 9.448
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecd65d1332f86154aa5a59c546e2b719, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 2.7389998
+      value: 3.515
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecd65d1332f86154aa5a59c546e2b719, type: 3}
       propertyPath: m_LocalRotation.w
